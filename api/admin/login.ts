@@ -1,0 +1,4 @@
+import { createHash,timingSafeEqual } from "node:crypto";
+import type { VRequest,VResponse } from "../_lib/security";
+import { isAdminConfigured,issueSession,setSession } from "../_lib/security";
+export default async function handler(req:VRequest,res:VResponse){if(req.method!=="POST")return res.status(405).json({error:"Method not allowed"});if(!isAdminConfigured())return res.status(503).json({error:"Set ADMIN_PASSWORD and SESSION_SECRET (at least 32 characters) on the server.",configured:false});const supplied=typeof req.body?.password==="string"?req.body.password:"";const expected=process.env.ADMIN_PASSWORD||"";const a=createHash("sha256").update(supplied).digest();const b=createHash("sha256").update(expected).digest();if(!supplied||!timingSafeEqual(a,b))return res.status(401).json({error:"Incorrect password",configured:true});setSession(res,issueSession());return res.status(200).json({ok:true})}

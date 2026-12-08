@@ -1,0 +1,11 @@
+{
+  "routes": [
+    { "path": "/", "type": "spa" },
+    { "path": "/admin", "type": "spa" },
+    { "path": "/api/assistant", "type": "function" },
+    { "path": "/api/admin/login", "type": "function" },
+    { "path": "/api/admin/logout", "type": "function" },
+    { "path": "/api/admin/products", "type": "function" },
+    { "path": "/api/admin/requests", "type": "function" }
+  ]
+}

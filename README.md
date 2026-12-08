@@ -1,14 +1,82 @@
-# DAEM VISION | الأمن والسلامة
+# DAEM VISION | دعم ڤيجن للأمن والسلامة
 
-React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
+واجهة عربية RTL افتراضياً مع تبديل الإنجليزية، مبنية بـ React وVite، ومهيأة للنشر على Render كخدمة Node أو على Vercel. يتضمن المشروع كتالوجاً استرشادياً من 24 فئة، استشارة تفاعلية، تفاصيل المنتجات، المقارنة والمفضلة والسلة المحفوظة محلياً، نموذج موعد مبدئي، مساعد DAEM AI مع fallback محلي، وواجهات إدارة خادمية اختيارية.
 
-- `pnpm dev`: development server; honors `PORT` (default 3000).
-- `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.
-- `pnpm db:migrate`: apply checked-in migrations. `pnpm db:push`: generate and apply new schema changes.
-- `pnpm check` / `pnpm test`: types and application tests.
+## تنبيه البيانات
 
-Start with the Webdev skill's default-template guide. Platform login, storage, payments and service contracts live in its shared references; read the relevant capability before extending its helper.
+عناصر الكتالوج اقتراحات وفئات إرشادية وليست إعلاناً عن مخزون. لا يتضمن المشروع قائمة SKU موثقة أو أسعاراً أو توفرًا أو ضمانات أو مواصفات منتج معتمدة. تظهر العبارة **«السعر والموديل والمواصفات والتوفر تحتاج تأكيد المتجر»** ولا يحسب الموقع سعراً أو إجمالياً. الرسوم داخل البطاقات تمثيلات للفئة وليست صور SKU. الشعار هو الملف الأصلي في `client/public/images/daem-vision.jpg` دون تغيير.
 
-`server/_core/publicConfig.ts` exposes only named public runtime values. Private keys stay server-side. The platform serves managed `/manus-storage/` assets; the application does not register a second proxy.
+بيانات التواصل: **DAEM VISION | دعم ڤيجن للأمن والسلامة**، الرياض، حي المونسية، شارع القناة، الهاتف `0580429250`، [واتساب](https://wa.me/966580429250)، [الخرائط](https://maps.app.goo.gl/H9Hk3vqyEokAHmLH6).
 
-Platform configuration is readable and editable through `webdev.config`. Default settings are initial values, not enforced constraints. The agent may modify the files, commands and configuration or follow the flexible guide for another stack.
+## التشغيل المحلي
+
+يتطلب Node.js حديثاً وpnpm.
+
+```bash
+pnpm install
+pnpm dev
+```
+
+يفتح Vite على `http://localhost:3000` (أو المنفذ الذي يحدده Vite). تحقق من المصدر والبناء:
+
+```bash
+pnpm check
+pnpm build
+pnpm start
+```
+
+ملفات `api/` مكتوبة بصيغة Vercel Serverless Functions. لتشغيلها مع الواجهة محلياً عبر Express، ابنِ وشغّل خادم Render:
+
+```bash
+pnpm build:render
+PORT=3000 pnpm start:render
+```
+
+الخادم يستمع على `0.0.0.0`؛ المنفذ الافتراضي `10000` ويُفضّل ترك Render يمرر `PORT`. مسار الفحص `GET /api/health`. يبقى `pnpm build` مسار بناء Vercel الحالي دون تغيير.
+
+## النشر على Render (Node Web Service)
+
+أضف المشروع كخدمة **Node Web Service**، وليس Static Site، واستخدم الإعدادات التالية:
+
+| الإعداد | القيمة |
+| --- | --- |
+| Build Command | `pnpm install --frozen-lockfile && pnpm build:render` |
+| Start Command | `pnpm start:render` |
+| Health Check Path (إن ظهر الحقل) | `/api/health` |
+| واجهة الملفات الثابتة | `dist/public` (يخدمها Express داخل الخدمة) |
+
+لا يوجد **Publish Directory** لخدمة Node Web Service؛ لا تنشئ إعداد Static Site أو تنشر `dist/public` منفصلاً. يضمّن `build:render` بناء Vite ثم يخرج نقطة تشغيل Express إلى `dist/render-server.mjs`. يمرر Render قيمة `PORT` تلقائياً؛ التطبيق يستخدم `10000` افتراضياً خارج Render ويربط على `0.0.0.0`. تتولى نقطة التشغيل تقديم API، ثم الملفات الثابتة وSPA fallback، مع رد JSON 404 لمسارات `/api/*` غير المعروفة. لا يلزم تعديل `vercel.json` أو إعدادات الحساب.
+
+لا ينفذ هذا التوثيق عملية نشر، ولا يغير الحسابات أو الأسرار. ضع القيم المطلوبة في Environment في إعدادات خدمة Render فقط.
+أضف `NODE_ENV=production` إلى بيئة الخدمة لضمان تفعيل سمة `Secure` لملف جلسة الإدارة كما هو معمول به في الإنتاج.
+
+## بديل: النشر على Vercel
+
+يبقى `vercel.json` ومسار `pnpm build` ووظائف `api/` بصيغتها الأصلية متاحة للنشر على Vercel. لا حاجة لتغيير إعداد Vercel لاستخدام Render، ولم يبدأ أي نشر خارجي ضمن هذه التغييرات.
+
+## الأسرار وإعدادها
+
+انسخ `.env.example` إلى `.env.local` للتطوير المحلي، أو أضف المتغيرات إلى Environment في خدمة Render (أو Vercel Project Settings → Environment Variables عند استخدام Vercel). لا تستخدم بادئة `VITE_` لهذه القيم ولا ترسلها للمتصفح:
+
+- `GEMINI_API_KEY` اختياري؛ يستخدمه فقط `api/assistant.ts`. عند غيابه أو فشل Gemini يعمل الرد المحلي مع تنبيه. `GEMINI_MODEL` اختياري (الافتراضي `gemini-2.0-flash`).
+- `ADMIN_PASSWORD` كلمة مرور الإدارة؛ مطلوبة لتفعيل تسجيل الدخول ولا توجد كلمة مرور افتراضية.
+- `SESSION_SECRET` سر عشوائي قوي لا يقل عن 32 حرفاً لتوقيع الجلسة؛ مطلوب لتفعيل الإدارة.
+- `SUPABASE_URL` عنوان قاعدة البيانات التي يختارها المستخدم (اختياري للكتالوج العام؛ يلزم للإدارة المتصلة بالبيانات).
+- `SUPABASE_SERVICE_ROLE_KEY` مفتاح الخدمة (اختياري)؛ خادمي فقط، ممنوع في الواجهة أو أي متغير `VITE_`.
+
+جلسة الإدارة موقعة، وتستخدم ملف تعريف ارتباط `HttpOnly` و`SameSite=Strict` مع `Secure` في الإنتاج. دون الأسرار تعرض `/admin` حالة إعداد ولا توهم بنجاح. تستلزم CRUD للمنتجات والطلبات جلسة الإدارة؛ وتستخدم نقاط `api/admin/products.ts` و`api/admin/requests.ts` مفتاح الخدمة خادمياً. لا يوجد تكامل رفع صور إدارة.
+
+## إعداد Supabase (اختياري)
+
+1. اختر مشروع Supabase المقصود وتحقق منه يدوياً؛ لا يفترض الموقع أن المشروع الموجود في الحساب هو الصحيح.
+2. راجع `supabase/schema.sql` ثم طبقه يدوياً على المشروع المختار عبر SQL Editor أو أداة مناسبة. **المخطط لا يُطبق آلياً بواسطة Render أو أوامر البناء/التشغيل؛ لا تطبقه قبل اختيار المشروع ومراجعته.**
+3. أضف `SUPABASE_URL` و`SUPABASE_SERVICE_ROLE_KEY` إلى بيئة الخادم فقط.
+4. المخطط ينشئ جدولي `products` و`requests` ويفعّل RLS ويسحب صلاحيات `anon` و`authenticated`؛ لا توجد صلاحيات دخول عامة. يستخدم الخادم مفتاح الخدمة بعد التحقق من الجلسة الموقعة.
+
+## Gemini والخصوصية
+
+`api/assistant.ts` هي نقطة الاتصال الخلفية الوحيدة بـ Gemini. يمرر المساعد قائمة الكتالوج الفعلية من `client/src/catalog.ts` مع تعليمات تمنع اختلاق السعر أو التوفر أو الضمان أو المواصفات. لا يصل المفتاح إلى JavaScript المتصفح. عند غياب المفتاح أو تعذر Gemini، يظهر fallback محلي مع رسالة توضح سبب عدم تفعيل الخدمة. لا تحفظ المحادثة في قاعدة البيانات.
+
+## حدود الإصدار الحالي
+
+طلبات المنتجات والمواعيد تفتح رسائل WhatsApp منظمة وتبقى مبدئية إلى أن يؤكد المتجر. تحفظ المفضلة والسلة في متصفح المستخدم. Supabase يبدأ بلا بيانات؛ لا يوجد دفع إلكتروني أو مخزون فعلي. وظائف CRUD جاهزة للتفعيل بعد إعداد الأسرار وربط قاعدة مختارة، ويلزم اختبار API بعد الإعداد. الرسوم مرسومة بـ CSS ولا تعتمد على صور بحث أو `/manus-storage`.
