@@ -44,6 +44,6 @@
 - [x] تحديث README ومنهجية البحث لشرح عدد المنتجات الموثقة فعليًا، ومصادر الصور وحقوقها وقيود الاستخدام.
 - [x] نجاح `pnpm check`, `pnpm test` (16 اختبارًا)، `pnpm run build:render` و`git diff --check` بعد التعديلات.
 - [ ] اختبار `GET /api/health` و`GET /api/products` وواجهة الموقع المنشورة بعد النشر.
-- [ ] دمج التغيير في فرع Render المعتمد بعد الفحوص، والتحقق من أن أحدث Deploy أصبح حيًا قبل إعلان اكتمال التحديث.
+- [~] دُفع commit `bd8a89a` إلى `main` بعد الفحوص. إعداد Render يشير إلى auto-deploy من main، لكن أحدث Deploy ما زال `a6d5a59` و`/api/products` الحي يعيد 24 منتجًا؛ لم يتأكد وصول التغيير إلى الإنتاج.
 - [x] الخدمة القائمة: https://daem-vision-website.onrender.com؛ متغير Render المؤكد سابقًا `NODE_ENV=production` فقط، وRender يتابع `main` في مستودع `render-source`.
 - [x] لا يُنشأ ملف ZIP ما لم يطلب المستخدم ذلك مجددًا.
