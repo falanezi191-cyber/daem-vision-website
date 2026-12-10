@@ -25,3 +25,145 @@ html{scroll-padding-top:82px}body{font-size:16px;line-height:1.7}.site-header{he
 @media(max-width:390px){.product-grid{gap:7px}.product-image{height:142px}.product-content{padding:9px}.product-actions{gap:3px}.product-actions .btn-small{font-size:9px}.hero h1{font-size:37px}}
 
 .product-brand{display:flex;align-items:center;justify-content:space-between;gap:6px}.verified-model-label{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto;padding:4px 7px;border:1px solid color-mix(in srgb,var(--teal),transparent 70%);border-radius:999px;background:var(--surface-2);color:var(--teal-dark);font-size:9px;font-weight:700;white-space:nowrap}
+
+
+/* DAEM VISION brand pass — original logo and its black / turquoise / gray palette */
+:root{
+  --text:#151a1c;
+  --muted:#66747a;
+  --line:#d8e0e2;
+  --teal:#20a0a8;
+  --teal-dark:#0b7078;
+  --navy:#090c0d;
+  --navy-2:#171e20;
+  --soft:#e2f2f3;
+  --header:rgba(248,250,250,.93);
+}
+:root[data-theme="dark"]{
+  --text:#eff4f5;
+  --muted:#aab7bb;
+  --line:#303a3e;
+  --teal:#38b8bf;
+  --teal-dark:#27a1a8;
+  --navy:#050708;
+  --navy-2:#11191c;
+  --soft:#17383b;
+  --header:rgba(8,11,12,.94);
+}
+:root[data-theme="comfort"]{
+  --text:#303638;
+  --muted:#6d7779;
+  --line:#d9dcd7;
+  --teal:#188a91;
+  --teal-dark:#126970;
+  --navy:#242b2d;
+  --navy-2:#343e40;
+  --soft:#e0efed;
+  --header:rgba(248,248,243,.95);
+}
+
+/* Keep the supplied mark intact: no circle crop, reshaping, filters, or overlay. */
+.brand img,.footer-brand img{
+  object-fit:contain;
+  border:0;
+  border-radius:0;
+  background:#000;
+  flex:0 0 auto;
+}
+.hero-panel{
+  background:linear-gradient(145deg,#050708 0%,#111719 67%,#070a0b 100%);
+  border-color:rgba(32,160,168,.38);
+  border-radius:14px 72px 14px 14px;
+}
+.hero-panel:before{border-radius:8px 58px 8px 8px}
+.hero-panel img{
+  width:72%;
+  height:72%;
+  object-fit:contain;
+  border-radius:0;
+  opacity:1;
+  filter:none;
+}
+.scanline{display:none}
+.hero-ring{border-color:rgba(32,160,168,.16)}
+.pulse,.live-dot,.art-dot{background:var(--teal)}
+.hero h1 em,.section-heading h2 em{color:var(--teal-dark)}
+.btn-primary{background:var(--teal-dark)}
+.btn-primary:hover{background:var(--teal)}
+.trust-strip{background:var(--navy)}
+.trust-strip span{color:#55c0c5}
+.contact-mark{
+  width:190px;
+  height:190px;
+  border-radius:18px;
+  background:#000;
+  border:1px solid rgba(32,160,168,.35);
+  box-shadow:0 18px 45px rgba(4,17,19,.2);
+}
+.contact-mark img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  border-radius:0;
+  padding:8px;
+}
+.floating-ai{
+  border:1px solid rgba(32,160,168,.55);
+  background:#080b0c;
+  color:#f5f8f8;
+}
+.floating-ai svg{color:#55c0c5}
+.chat-widget{border-color:color-mix(in srgb,var(--teal),var(--line) 55%)}
+.chat-head{background:#080b0c;border-bottom:1px solid rgba(32,160,168,.34)}
+.ai-avatar{background:#12383b;color:#67cbd0}
+.chat-welcome{
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:var(--bg);
+  padding:18px 15px;
+  line-height:1.75;
+}
+.chat-welcome p{margin:10px 0 0;color:var(--text)}
+.ai-suggestions{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:14px}
+.ai-suggestion{
+  border:1px solid color-mix(in srgb,var(--teal),var(--line) 45%);
+  border-radius:999px;
+  background:var(--surface);
+  color:var(--teal-dark);
+  padding:7px 10px;
+  font-size:11px;
+  line-height:1.35;
+  transition:background .18s,border-color .18s,transform .18s;
+}
+.ai-suggestion:hover{background:var(--soft);border-color:var(--teal);transform:translateY(-1px)}
+.chat-bubble.ai{border:1px solid var(--line)}
+.chat-compose button{background:var(--teal-dark)}
+.chat-compose button:hover{background:var(--teal)}
+.ai-notice{color:var(--muted);background:var(--surface-2);line-height:1.5}
+
+@media(max-width:720px){
+  .brand img{width:42px;height:42px}
+  .hero-panel{border-radius:12px 52px 12px 12px}
+  .hero-panel:before{border-radius:7px 42px 7px 7px}
+  .hero-panel img{width:74%;height:74%}
+  .contact-mark{width:86px;height:86px;border-radius:12px}
+  .contact-mark img{padding:4px}
+  .floating-ai{
+    bottom:calc(13px + env(safe-area-inset-bottom));
+    inset-inline-end:13px;
+    width:48px;
+    height:48px;
+    padding:0;
+    border-radius:50%;
+    justify-content:center;
+  }
+  .floating-ai span{display:none}
+  .chat-widget{
+    bottom:calc(70px + env(safe-area-inset-bottom));
+    inset-inline-end:10px;
+    width:calc(100vw - 20px);
+    max-height:calc(82dvh - env(safe-area-inset-bottom));
+  }
+  .chat-welcome{padding:15px 12px}
+  .ai-suggestion{font-size:10px}
+}

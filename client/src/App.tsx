@@ -100,9 +100,13 @@ const AR = {
   preliminary: "سيكون هذا طلباً مبدئياً؛ لا يتأكد إلا بعد رد المتجر.",
   close: "إغلاق",
   askAI: "اسأل DAEM AI",
-  aiIntro:
-    "مساعد أولي لاختيار الفئات المناسبة من كتالوجنا. لا يؤكد الأسعار أو التوفر.",
-  aiPlaceholder: "اكتب سؤالك عن احتياجك...",
+  aiIntro: "دليل DAEM للموديلات الموثقة",
+  aiWelcome:
+    "هلا والله! أساعدك تختار من الموديلات الموثقة. قلّي وش المكان ووش ودّك تأمّنه، ونمشيها سوا. السعر والتوفر والضمان نأكدها من المتجر.",
+  aiQuick: ["أبي كاميرا للبيت", "وش الفرق بين Wi‑Fi وIP؟", "عندكم قفل ذكي موثّق؟"],
+  aiLocalNotice: "الدليل المحلي متاح؛ السعر والتوفر والضمان يؤكدها المتجر.",
+  aiOfflineNotice: "تعذّر الاتصال بالخدمة؛ أساعدك الآن من الكتالوج المحلي.",
+  aiPlaceholder: "قلّي وش تدور عليه...",
   sendQuestion: "إرسال",
   consultation: "مستشار الحلول",
   appointmentTitle: "اطلب معاينة أو خدمة",
@@ -214,9 +218,13 @@ const EN: typeof AR = {
     "This is a preliminary request; it is not confirmed until the store replies.",
   close: "Close",
   askAI: "Ask DAEM AI",
-  aiIntro:
-    "A preliminary guide to categories in our catalog. It cannot confirm price or availability.",
-  aiPlaceholder: "Ask about your needs...",
+  aiIntro: "A friendly guide to documented models",
+  aiWelcome:
+    "Hey! I can help you explore documented models. Tell me what space you’re securing and what you need—we’ll figure out the next step together. Prices, stock, and warranty need store confirmation.",
+  aiQuick: ["I need a camera for home", "Wi‑Fi vs IP?", "Any verified smart locks?"],
+  aiLocalNotice: "The local guide is active; please confirm price, stock, and warranty with the store.",
+  aiOfflineNotice: "I can’t reach the service right now, so I’ll use the local catalog guide.",
+  aiPlaceholder: "Tell me what you’re looking for...",
   sendQuestion: "Send",
   consultation: "Solution finder",
   appointmentTitle: "Request a visit or service",
@@ -581,38 +589,97 @@ function App() {
       if (data.reply) {
         setChat(s => [...s, { who: "ai", text: data.reply }]);
         setAiNotice(
-          data.mode === "local"
-            ? "المساعد المحلي يعمل الآن؛ إعداد Gemini غير متاح أو لم يُفعّل."
-            : ""
+          data.mode === "local" ? data.setupMessage || t.aiLocalNotice : ""
         );
       } else throw new Error(data.error || "تعذر الاتصال");
     } catch {
-      setChat(s => [...s, { who: "ai", text: localAnswer(question, lang) }]);
-      setAiNotice(
-        "تعذر الاتصال بالخدمة الذكية؛ هذه إجابة محلية عامة. يلزم إعداد GEMINI_API_KEY لتفعيل Gemini."
-      );
+      setChat(s => [
+        ...s,
+        {
+          who: "ai",
+          text: localAnswer(question, lang, [
+            ...chat,
+            { who: "user", text: question },
+          ]),
+        },
+      ]);
+      setAiNotice(t.aiOfflineNotice);
     } finally {
       setChatBusy(false);
     }
   };
-  const localAnswer = (q: string, l: Lang) => {
-    const query = q.toLocaleLowerCase();
+  const localAnswer = (
+    q: string,
+    l: Lang,
+    history: { who: "ai" | "user"; text: string }[] = []
+  ) => {
+    const query = q
+      .toLocaleLowerCase()
+      .normalize("NFKC")
+      .replace(/[\u064B-\u065F\u0670]/g, "")
+      .replace(/[أإآ]/g, "ا")
+      .replace(/ة/g, "ه")
+      .trim()
+      .replace(/[.!?؟،؛,]+/g, " ");
+    const previous = history
+      .filter(turn => turn.who === "user")
+      .slice(-4)
+      .map(turn => turn.text.toLocaleLowerCase())
+      .join(" ");
+    const greeting = /^(السلام عليكم(?: ورحمه الله(?: وبركاته)?)?|وعليكم السلام(?: ورحمه الله(?: وبركاته)?)?|هلا(?: والله)?|مرحبا|اهلا|صباح الخير|مساء الخير|hi|hello|hey)[\s ]*$/i.test(query);
+    if (greeting)
+      return l === "en"
+        ? "Hello! How can I help you today? Tell me what you’re looking to secure."
+        : "وعليكم السلام ورحمة الله، هلا والله! وش أقدر أساعدك فيه؟";
+    if (/^(شكرا|مشكور|يعطيك العافيه|thanks|thank you)[\s ]*$/i.test(query))
+      return l === "en" ? "You’re welcome—happy to help." : "العفو، بالخدمة!";
+
+    const cameraDetailFollowUp = /(التصوير|تصوير|الصورة|بالليل|ليلي|الرؤية الليلية|الاضاءة|التغطية|low light|night vision|night|image quality|resolution|zoom|infrared|does it|how does it|can it|its)/i.test(query);
+    const unrelatedRequest = /(العنوان|عنوانكم|موقع المتجر|رقم الهاتف|ساعات العمل|address|location|phone number|opening hours|contact details)/i.test(query);
+    const isFollowUp = !unrelatedRequest && (
+      cameraDetailFollowUp ||
+      /^(طيب|تمام|ممتاز|وش رايك|ايش رايك|وش تنصح|وش الافضل|ايش الافضل|انسب خيار|والخيار الثاني|والثاني|وهذي|وهذا|داخل|خارج|بالخارج|برا|بره|outside|inside|indoor|outdoor|and|what about|how about|which one|tell me more|more on|how much|is it available|كم سعرها|متوفر|can you explain)(?:\s|$)/.test(query)
+    );
+    const allContext = isFollowUp ? `${query} ${previous}` : query;
+    const asksPrice = /(كم سعر|سعر|بكم|price|how much|cost|متوفر|موجود|stock|available|ضمان|warranty)/i.test(query);
+    if (asksPrice)
+      return l === "en"
+        ? "I don’t have confirmed price, stock, or warranty details, so I don’t want to guess. Share the model name and I can help with its documented information."
+        : "ما عندي سعر أو توفر أو ضمان مؤكد، وما أبي أخمّن عليك. أرسل اسم الموديل وأساعدك بالمعلومات الموثقة عنه.";
+
     const terms = l === "en"
-      ? ["camera", "surveillance", "intercom", "doorbell", "lock"]
-      : ["كاميرا", "مراقبة", "انتركم", "انتركوم", "جرس", "قفل"];
-    const requestedTerms = terms.filter(term => query.includes(term));
+      ? ["camera", "cameras", "surveillance", "intercom", "doorbell", "lock"]
+      : ["كاميرا", "كاميرات", "مراقبة", "انتركم", "انتركوم", "جرس", "قفل", "اقفال"];
+    const requestedTerms = terms.filter(term => allContext.includes(term));
+    const askedCamera = requestedTerms.some(term => ["camera", "cameras", "surveillance", "كاميرا", "كاميرات", "مراقبة"].includes(term));
+    const askedLock = requestedTerms.some(term => term === "lock" || term === "قفل" || term === "اقفال");
+    if (askedCamera && /(التصوير|تصوير|بالليل|ليلي|الرؤية الليلية|low light|night vision|night)/i.test(query))
+      return l === "en"
+        ? "Low-light performance depends on the exact camera model, and I don’t want to assume a feature from the category alone. Which model are you looking at?"
+        : "التصوير بالليل يعتمد على موديل الكاميرا نفسه، وما ودي أفترض ميزة من اسم الفئة بس. أي موديل تقصد؟";
     const found = catalogProducts
       .filter(hasVerifiedProductEvidence)
-      .filter(p => {
-        const view = productForLanguage(p, l);
+      .filter(product => {
+        const view = productForLanguage(product, l);
         const searchable = [view.name, view.model, view.category].join(" ").toLocaleLowerCase();
-        return searchable.includes(query) || requestedTerms.some(term => searchable.includes(term));
+        return (
+          (query.length > 3 && searchable.includes(query)) ||
+          requestedTerms.some(term => searchable.includes(term))
+        );
       })
       .slice(0, 3)
-      .map(p => productForLanguage(p, l));
-    if (l === "en")
-      return `I can suggest source-verified models only and cannot confirm price, local stock, or warranty. ${found.length ? `Relevant catalog models: ${found.map(x => `${x.name} (${x.model})`).join(", ")}.` : "Tell me whether you need cameras, an intercom/doorbell, or a smart lock, plus the site type and installation needs."} Please contact the store to verify details.`;
-    return `أقترح موديلات موثقة بمصادرها فقط، ولا أؤكد السعر أو المخزون المحلي أو الضمان. ${found.length ? `قد تناسبك هذه الموديلات: ${found.map(x => `${x.name} (${x.model})`).join("، ")}.` : "حدد هل تبحث عن كاميرات أو إنتركم/جرس أو قفل ذكي، ونوع الموقع واحتياج التركيب."} تواصل مع المتجر لتأكيد التفاصيل.`;
+      .map(product => productForLanguage(product, l));
+    if (askedLock && !found.length)
+      return l === "en"
+        ? "I don’t currently have a source-verified smart-lock model to recommend, and I don’t want to make one up."
+        : "ما عندي حاليًا موديل قفل ذكي موثّق أقدر أوصي فيه، وما ودي أختلق لك.";
+    if (found.length)
+      return l === "en"
+        ? `These documented models may be relevant: ${found.map(product => `${product.name} (${product.model})`).join(", ")}. Price, stock, warranty, and installation fit need store confirmation. What kind of place is it?`
+        : `من الموديلات الموثقة، ممكن تناسبك: ${found.map(product => `${product.name} (${product.model})`).join("، ")}. السعر والتوفر والضمان وملاءمة التركيب يؤكدها المتجر. المكان بيت ولا محل؟`;
+    return l === "en"
+      ? "Sure, I can help you narrow it down. Are you looking at cameras, an intercom/doorbell, or another security need?"
+      : "أكيد أساعدك. تدور كاميرات، إنتركم/جرس، ولا عندك احتياج أمني ثاني؟ قلّي وش المكان ونمشيها خطوة خطوة.";
   };
   const questions = [
     {
@@ -755,7 +822,10 @@ function App() {
           go("/");
         }}
       >
-        <img src="/images/daem-vision.jpg" alt="DAEM VISION" />
+        <img
+          src="/images/daem-vision.jpg"
+          alt={lang === "ar" ? "الشعار الأصلي لدايم ڤيجن" : "Original DAEM VISION logo"}
+        />
         <span>
           <b>DAEM VISION</b>
           <small>{t.brand}</small>
@@ -1086,7 +1156,7 @@ function App() {
             <div className="hero-panel">
               <img
                 src="/images/daem-vision.jpg"
-                alt="شعار DAEM VISION الأصلي"
+                alt={lang === "ar" ? "شعار DAEM VISION الأصلي" : "Original DAEM VISION logo"}
               />
               <div className="scanline" />
               <div className="hero-caption">
@@ -1600,17 +1670,24 @@ function App() {
             </div>
           </div>
           <div className="contact-mark">
-            <img src="/images/daem-vision.jpg" alt="DAEM VISION" />
+            <img
+              src="/images/daem-vision.jpg"
+              alt={lang === "ar" ? "شعار DAEM VISION الأصلي" : "Original DAEM VISION logo"}
+            />
           </div>
         </section>
       </main>
       <Footer t={t} />
-      <button className="floating-ai" onClick={() => setChatOpen(true)}>
+      <button
+        className="floating-ai"
+        aria-label={t.askAI}
+        onClick={() => setChatOpen(true)}
+      >
         <Sparkles size={18} />
         <span>DAEM AI</span>
       </button>
       {chatOpen && (
-        <div className="chat-widget">
+        <div className="chat-widget" role="dialog" aria-label={t.askAI}>
           <div className="chat-head">
             <div className="ai-avatar">
               <Sparkles size={17} />
@@ -1627,8 +1704,20 @@ function App() {
             {chat.length === 0 && (
               <div className="chat-welcome">
                 <Sparkles size={20} />
-                <p>{t.aiIntro}</p>
+                <p>{t.aiWelcome}</p>
                 {aiNotice && <small>{aiNotice}</small>}
+                <div className="ai-suggestions">
+                  {t.aiQuick.map(suggestion => (
+                    <button
+                      type="button"
+                      className="ai-suggestion"
+                      key={suggestion}
+                      onClick={() => setChatText(suggestion)}
+                    >
+                      {suggestion}
+                    </button>
+                  ))}
+                </div>
               </div>
             )}
             {chat.map((m, i) => (
@@ -1645,8 +1734,14 @@ function App() {
               onChange={e => setChatText(e.target.value)}
               onKeyDown={e => e.key === "Enter" && void askAI()}
               placeholder={t.aiPlaceholder}
+              aria-label={t.aiPlaceholder}
+              dir={lang === "ar" ? "rtl" : "ltr"}
             />
-            <button onClick={() => void askAI()} disabled={chatBusy}>
+            <button
+              onClick={() => void askAI()}
+              disabled={chatBusy}
+              aria-label={t.sendQuestion}
+            >
               <Send size={18} />
             </button>
           </div>
@@ -2049,7 +2144,7 @@ function Footer({ t }: { t: typeof AR }) {
   return (
     <footer className="footer">
       <div className="footer-brand">
-        <img src="/images/daem-vision.jpg" alt="DAEM VISION" />
+        <img src="/images/daem-vision.jpg" alt={t.brand} />
         <span>
           <b>DAEM VISION</b>
           <small>{t.brand}</small>
