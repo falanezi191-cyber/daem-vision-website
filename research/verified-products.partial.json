@@ -1,0 +1,95 @@
+{
+  "items": [
+    {
+      "id": "reolink-rlc-811a",
+      "company": "Reolink",
+      "model": "RLC-811A",
+      "name": "كاميرا مراقبة Reolink RLC-811A بدقة 4K وتقريب بصري 5×",
+      "description": "كاميرا مراقبة شبكية من Reolink. تذكر الشركة دقة 4K (8 ميجابكسل) وتقريبًا بصريًا 5×، مع كشف الأشخاص والمركبات والحيوانات.",
+      "category": "كاميرات المراقبة",
+      "connection": "PoE",
+      "usage": "",
+      "icon": "camera",
+      "image": "/images/products/item-001.webp",
+      "manufacturerPage": "https://reolink.com/product/rlc-811a/",
+      "sourceUrls": [
+        "https://reolink.com/product/rlc-811a/",
+        "https://home-cdn.reolink.us/wp-content/uploads/2025/04/210833451745224425.7206.jpg.webp",
+        "https://reolink.com/terms-conditions/"
+      ],
+      "imageSourcePage": "https://reolink.com/product/rlc-811a/",
+      "copyrightStatus": "الصورة من صفحة Reolink الرسمية. تنص شروط الموقع على أن محتواه، بما فيه الصور، مملوك لـ Reolink أو الجهات المرخِّصة أو أطراف أخرى، ولا تحدد صاحب الحق الفردي لهذه الصورة. لا تمنح الشروط إذنًا تجاريًا لإعادة الاستخدام؛ يلزم الحصول على تصريح قبل الاستخدام التجاري.",
+      "verifiedSpecs": [
+        "دقة 4K (8MP) — https://reolink.com/product/rlc-811a/",
+        "تقريب بصري 5× — https://reolink.com/product/rlc-811a/",
+        "كشف الأشخاص والمركبات والحيوانات — https://reolink.com/product/rlc-811a/",
+        "طاقة عبر الإيثرنت (PoE) — https://reolink.com/product/rlc-811a/"
+      ],
+      "verifiedModel": true,
+      "translations": {
+        "en": {
+          "name": "Reolink RLC-811A 4K PoE Camera with 5× Optical Zoom",
+          "company": "Reolink",
+          "model": "RLC-811A",
+          "category": "Security cameras",
+          "connection": "PoE",
+          "usage": "",
+          "description": "Reolink's RLC-811A is an IP security camera. The manufacturer lists 4K (8MP) video, 5× optical zoom, and person, vehicle, and animal detection.",
+          "verifiedSpecs": [
+            "4K (8MP) video — https://reolink.com/product/rlc-811a/",
+            "5× optical zoom — https://reolink.com/product/rlc-811a/",
+            "Person, vehicle, and animal detection — https://reolink.com/product/rlc-811a/",
+            "Power over Ethernet (PoE) — https://reolink.com/product/rlc-811a/"
+          ],
+          "copyrightStatus": "Image from Reolink's official product page. Reolink's terms state that website content, including images, belongs to Reolink, its licensors, or other parties; the individual rights holder is not identified. The terms do not grant commercial reuse. Obtain permission before commercial use."
+        }
+      }
+    },
+    {
+      "id": "reolink-rlc-810a",
+      "company": "Reolink",
+      "model": "RLC-810A",
+      "name": "كاميرا مراقبة شبكية Reolink RLC-810A بدقة 4K",
+      "description": "كاميرا مراقبة شبكية من Reolink بدقة 4K (8 ميجابكسل)، تدعم PoE وكشف الأشخاص والمركبات والحيوانات، والرؤية الليلية بالأشعة تحت الحمراء حتى 30 مترًا، وتسجيل الصوت عبر ميكروفون مدمج.",
+      "category": "كاميرات المراقبة",
+      "connection": "PoE",
+      "usage": "",
+      "icon": "camera",
+      "image": "/images/products/item-002.webp",
+      "manufacturerPage": "https://reolink.com/product/rlc-810a/",
+      "sourceUrls": [
+        "https://reolink.com/product/rlc-810a/",
+        "https://reolink.com/ee/product/rlc-810A/",
+        "https://home-cdn.reolink.us/wp-content/uploads/2025/04/170301331744858893.3765.jpg.webp",
+        "https://reolink.com/terms-conditions/"
+      ],
+      "imageSourcePage": "https://reolink.com/ee/product/rlc-810A/",
+      "copyrightStatus": "الصورة ناشرها Reolink عبر CDN الرسمي؛ صفحة المنتج لا تحدد صاحب الحق الفردي ولا تعرض ترخيصًا تجاريًا لإعادة الاستخدام. حالة الإذن غير معلومة ولا يُفترض وجوده.",
+      "verifiedSpecs": [
+        "دقة 3840×2160 (8MP) عند 25 إطارًا/ثانية — https://reolink.com/product/rlc-810a/",
+        "كشف ذكي للأشخاص والمركبات والحيوانات — https://reolink.com/product/rlc-810a/",
+        "رؤية ليلية بالأشعة تحت الحمراء حتى 30 مترًا — https://reolink.com/product/rlc-810a/",
+        "طاقة PoE وفق IEEE 802.3af — https://reolink.com/product/rlc-810a/"
+      ],
+      "verifiedModel": true,
+      "translations": {
+        "en": {
+          "name": "Reolink RLC-810A 4K PoE IP Camera",
+          "company": "Reolink",
+          "model": "RLC-810A",
+          "category": "Security cameras",
+          "connection": "PoE",
+          "usage": "",
+          "description": "Reolink's 4K (8MP) network camera supports PoE, person, vehicle, and animal detection, infrared night vision up to 30 m (100 ft), and audio recording through a built-in microphone.",
+          "verifiedSpecs": [
+            "3840×2160 (8MP) video at 25 fps — https://reolink.com/product/rlc-810a/",
+            "Person, vehicle, and animal detection — https://reolink.com/product/rlc-810a/",
+            "Infrared night vision up to 30 m (100 ft) — https://reolink.com/product/rlc-810a/",
+            "PoE power per IEEE 802.3af — https://reolink.com/product/rlc-810a/"
+          ],
+          "copyrightStatus": "Image published by Reolink through its official CDN. The product page does not identify the individual rights holder or state a commercial reuse license. Permission status is unknown; no permission is implied."
+        }
+      }
+    }
+  ]
+}

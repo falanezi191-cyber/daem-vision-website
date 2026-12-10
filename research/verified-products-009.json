@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "id": "reolink-duo-3-poe",
+      "company": "Reolink",
+      "model": "Duo 3 PoE",
+      "name": "كاميرا Reolink Duo 3 PoE ثنائية العدسة",
+      "description": "كاميرا مراقبة شبكية سلكية PoE بعدستين، بدقة 16 ميجابكسل ومجال رؤية بانورامي أفقي 180°.",
+      "category": "كاميرات المراقبة",
+      "connection": "PoE",
+      "usage": "",
+      "icon": "camera",
+      "image": "/images/products/item-009.png",
+      "manufacturerPage": "https://reolink.com/product/reolink-duo-3-poe/",
+      "sourceUrls": [
+        "https://reolink.com/product/reolink-duo-3-poe/",
+        "https://support.reolink.com/c/duo-3-poe/",
+        "https://m.reolink.com/files/docs/specs/QSG/reolink-duo-3-poe/EN-Reolink-Duo-3-PoE.pdf",
+        "https://m.reolink.com/us/terms-conditions/"
+      ],
+      "imageSourcePage": "https://reolink.com/product/reolink-duo-3-poe/",
+      "copyrightStatus": "الصورة مستضافة على نطاق Reolink الرسمي وتظهر في صفحة المنتج. تنص شروط الشركة على أن حقوق محتواها، بما فيه الصور، تعود إلى Reolink أو المرخِّصين أو أطراف معيّنة؛ لم يُذكر صاحب الصورة المحددة بالاسم. لا تنص الصفحة على ترخيص لإعادة الاستخدام التجاري، وتشترط الشروط وجود تفويض أو موافقة كتابية مسبقة للاستخدام غير المصرح به؛ الإذن التجاري غير معلوم وغير ممنوح صراحةً.",
+      "verifiedSpecs": [
+        "دقة 16 ميجابكسل (7680×2160) حتى 20 إطارًا/ثانية — https://reolink.com/product/reolink-duo-3-poe/",
+        "مجال رؤية أفقي 180° ورأسي 55° — https://reolink.com/product/reolink-duo-3-poe/",
+        "PoE وفق IEEE 802.3af، ومنفذ إيثرنت RJ45 بسرعة 10/100 Mbps — https://m.reolink.com/files/docs/specs/QSG/reolink-duo-3-poe/EN-Reolink-Duo-3-PoE.pdf",
+        "تصنيف مقاومة العوامل الجوية IP67 — https://reolink.com/product/reolink-duo-3-poe/"
+      ],
+      "verifiedModel": true,
+      "translations": {
+        "en": {
+          "name": "Reolink Duo 3 PoE Dual-Lens Security Camera",
+          "company": "Reolink",
+          "model": "Duo 3 PoE",
+          "category": "Security cameras",
+          "connection": "PoE",
+          "usage": "",
+          "description": "A dual-lens wired PoE network security camera with 16MP resolution and a 180° horizontal panoramic field of view.",
+          "verifiedSpecs": [
+            "16MP (7680×2160) resolution up to 20 fps — https://reolink.com/product/reolink-duo-3-poe/",
+            "180° horizontal and 55° vertical field of view — https://reolink.com/product/reolink-duo-3-poe/",
+            "PoE per IEEE 802.3af and 10/100 Mbps RJ45 Ethernet port — https://m.reolink.com/files/docs/specs/QSG/reolink-duo-3-poe/EN-Reolink-Duo-3-PoE.pdf",
+            "IP67 weather-resistance rating — https://reolink.com/product/reolink-duo-3-poe/"
+          ],
+          "copyrightStatus": "Image hosted on an official Reolink domain and shown on the product page. Reolink's terms assign image rights to Reolink, licensors, or other parties; the specific photographer is not identified. No commercial license is stated. Commercial permission is unknown and not expressly granted."
+        }
+      }
+    }
+  ]
+}

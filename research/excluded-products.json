@@ -1,0 +1,71 @@
+{
+  "items": [
+    {
+      "id": "tp-link-tapo-c325wb",
+      "model": "Tapo C325WB",
+      "company": "TP-Link",
+      "manufacturerPage": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c325wb/",
+      "sourceUrls": [
+        "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c325wb/",
+        "https://privacy.tp-link.com/web/official/terms-of-use",
+        "https://static.tp-link.com/upload/image-line/Tapo_C325WB_EU_2.0_overview_01-1_large_20241221061245u.jpg"
+      ],
+      "copyrightStatus": "شروط TP-Link تنسب حقوق محتوى الموقع إلى TP-Link Systems Inc. وتقصر الاستخدام على الشخصي غير التجاري، وتطلب موافقة خطية مسبقة للاستخدام التجاري أو العام. لم يُحدد صاحب الحق الفردي للصورة ولم يُحفظ ملف محلي لها.",
+      "reasonExcluded": "لم تتوفر صورة محلية صالحة للعرض مع إذن تجاري مثبت. استُبعد المرشح بدل تضمين ملف لا يسمح المصدر باستخدامه التجاري دون موافقة كتابية."
+    },
+    {
+      "id": "hikvision-ds-2cd2143g2-iu",
+      "model": "DS-2CD2143G2-IU",
+      "company": "Hikvision",
+      "manufacturerPage": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2143g2-iu/",
+      "sourceUrls": [
+        "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2143g2-iu/",
+        "https://assets.hikvision.com/prd/normal/all/doc/sm000058856/DS-2CD2143G2-IU_Datasheet_20260525.pdf",
+        "https://www.hikvision.com/en/policies/website-image-copyright-statement/"
+      ],
+      "copyrightStatus": "حقوق صور الموقع ومحتواه تعود إلى Hangzhou Hikvision Digital Technology Co., Ltd. وبيان الشركة يمنع النسخ أو الاستخدام دون إذن كتابي؛ لا يصرح المصدر بإعادة الاستخدام التجاري. فُحصت مصغرات نتائج بحث الصور ومصادرها، لكن تعذر تثبيت رابط ملف صورة مطابق من النطاق الرسمي بصورة يمكن اعتمادها، لذا تُركت حقول الصورة فارغة.",
+      "reasonExcluded": "تم التحقق من الموديل، لكن لم تتوفر صورة محلية مطابقة صالحة للعرض؛ لذلك لم يُدرج كسجل إنتاج."
+    },
+    {
+      "id": "hikvision-ds-2cd1t43g2-liu",
+      "model": "DS-2CD1T43G2-LIU",
+      "company": "Hikvision",
+      "manufacturerPage": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/value-series/ds-2cd1t43g2-liu-f-/",
+      "sourceUrls": [
+        "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/value-series/ds-2cd1t43g2-liu-f-/",
+        "https://assets.hikvision.com/prd/public/all/doc/sm000042439/DS-2CD1T43G2-LIUF_Datasheet_20230914.pdf",
+        "https://www.hikvision.com/en/policies/website-image-copyright-statement/"
+      ],
+      "copyrightStatus": "صاحب حقوق محتوى الموقع وصوره هو Hangzhou Hikvision Digital Technology Co., Ltd. وينص إشعار Hikvision على عدم إعادة إنتاج الصور أو نسخها أو تعديلها دون إذن خطي؛ لا يصرح المصدر بإعادة الاستخدام التجاري دون هذا الإذن. أظهرت مصغرات بحث الصور الرسمية في الموضعين 2 و7 صورة كاميرا من صفحة المنتج، لكن رابط ملف الصورة المعروض على الصفحة يحمل اسم موديل DS-2CD1T23G2-LI، لذلك لم أعتبر تطابقه مع DS-2CD1T43G2-LIU مؤكدًا ولم أنسخ الصورة.",
+      "reasonExcluded": "تم التحقق من الموديل، لكن لم تتوفر صورة محلية مطابقة صالحة للعرض؛ لذلك لم يُدرج كسجل إنتاج."
+    },
+    {
+      "id": "dahua-ipc-hfw5442e-ze",
+      "model": "IPC-HFW5442E-ZE",
+      "company": "Dahua",
+      "manufacturerPage": "https://www.dahuatech.com/de/products/network-products/network-cameras/WizMind-8-Series/5-Series/4MP/IPC-HFW5442E-ZE",
+      "sourceUrls": [
+        "https://www.dahuatech.com/de/products/network-products/network-cameras/WizMind-8-Series/5-Series/4MP/IPC-HFW5442E-ZE",
+        "https://materialfile.dahuasecurity.com/uploads/cpq/prm-os-srv-res/smart/datasheetzipfiles/IPC-HFW5442E-ZE_datasheet_20220217.pdf",
+        "https://material.dahuasecurity.com/uploads/image/20210928/DH-IPC-HFW5442E-ZE1_thumb_thumb.png",
+        "https://www.dahuasecurity.com/page/terms-of-use"
+      ],
+      "copyrightStatus": "مالك حقوق محتوى الموقع وصوره: Zhejiang Dahua Technology Co., Ltd. شروط Dahua تسمح بالاستخدام الشخصي غير التجاري فقط، وتحظر نسخ أو تنزيل المحتوى لغير ذلك دون موافقة خطية مسبقة؛ لذلك لم تُحفظ الصورة المطابقة في ملف الكتالوج. الاستخدام التجاري غير مصرح به دون تلك الموافقة. الشروط: https://www.dahuasecurity.com/page/terms-of-use",
+      "reasonExcluded": "تم التحقق من الموديل، لكن لم تتوفر صورة محلية مطابقة صالحة للعرض؛ لذلك لم يُدرج كسجل إنتاج."
+    },
+    {
+      "id": "axis-axis-m2036-le",
+      "model": "AXIS M2036-LE",
+      "company": "Axis",
+      "manufacturerPage": "https://www.axis.com/products/axis-m2036-le",
+      "sourceUrls": [
+        "https://www.axis.com/products/axis-m2036-le",
+        "https://www.axis.com/dam/public/5d/b6/81/datasheet-axis-m2036-le-bullet-camera-en-US-367671.pdf",
+        "https://www.axis.com/legal/trademark-and-copyright-user-guidelines",
+        "https://www.axis.com/dam/public/e9/35/3c/guidelines-for-using-axis-trademarks-and-copyrights-en-US-186188.pdf"
+      ],
+      "copyrightStatus": "مالك الصور الأصلية هو Axis Communications AB. تنص إرشادات Axis المنشورة على أن الشركة لا تسمح لأطراف ثالثة باستخدام صور منتجاتها الأصلية، وتجيز بدلًا من ذلك الربط بصفحة المنتج؛ لذا لم تُنسخ الصورة ولم يُدرج رابط ملفها، ولا يوجد إذن عام معلن بإعادة استخدامها تجاريًا. المصدر: https://www.axis.com/legal/trademark-and-copyright-user-guidelines وhttps://www.axis.com/dam/public/e9/35/3c/guidelines-for-using-axis-trademarks-and-copyrights-en-US-186188.pdf",
+      "reasonExcluded": "تم التحقق من الموديل، لكن لم تتوفر صورة محلية مطابقة صالحة للعرض؛ لذلك لم يُدرج كسجل إنتاج."
+    }
+  ]
+}

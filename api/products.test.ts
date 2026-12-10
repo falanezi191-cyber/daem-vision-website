@@ -25,7 +25,7 @@ describe("public products API", () => {
     expect(result.code).toBe(200);
     expect(result.headers["Cache-Control"]).toContain("public");
     expect(result.body).toMatchObject({ source: "static", advisory: true });
-    expect((result.body as any).products).toHaveLength(24);
+    expect((result.body as any).products).toHaveLength(71);
     expect(JSON.stringify(result.body)).not.toContain("SERVICE_ROLE_KEY");
   });
 

@@ -1,0 +1,262 @@
+{
+  "items": [
+    {
+      "id": "reolink-rlc-520a",
+      "company": "Reolink",
+      "model": "RLC-520A",
+      "name": "كاميرا مراقبة شبكية قُبّبية Reolink RLC-520A",
+      "description": "كاميرا مراقبة شبكية قُبّبية بدقة 5 ميجابكسل، تعمل عبر PoE، وتدعم اكتشاف الأشخاص والمركبات والحيوانات. تذكر صفحة الشركة رؤية ليلية حتى 30 مترًا (100 قدم).",
+      "category": "كاميرات المراقبة",
+      "connection": "PoE",
+      "usage": "",
+      "icon": "camera",
+      "image": "/images/products/item-003.png",
+      "manufacturerPage": "https://reolink.com/product/rlc-520a/",
+      "sourceUrls": [
+        "https://reolink.com/product/rlc-520a/",
+        "https://home-cdn.reolink.us/wp-content/assets/multiple-languages/manual/Reolink_PoE_Camera_User_Manual.pdf?download_name=Reolink_PoE_Camera_User_Manual.pdf&v=1793155118489",
+        "https://reolink.com/terms-conditions/"
+      ],
+      "imageSourcePage": "https://reolink.com/product/rlc-520a/",
+      "copyrightStatus": "الصورة مستضافة على خادم Reolink وتعرضها صفحة المنتج الرسمية لعنصر معرّف لدى الشركة باسم RLC-520A. تنسب الشروط حقوق محتوى الموقع، ومنها الصور، إلى Reolink أو المرخِّصين أو أطراف أخرى، وتحظر النسخ أو التوزيع دون إذن. لم يظهر تصريح بإعادة الاستخدام التجاري؛ يلزم الحصول على إذن قبل الاستخدام التجاري.",
+      "verifiedSpecs": [
+        "الدقة: 2560 × 1920 (5 ميجابكسل) — https://reolink.com/product/rlc-520a/",
+        "الرؤية الليلية حتى 30 مترًا (100 قدم) مع 18 مصباح IR — https://reolink.com/product/rlc-520a/",
+        "طاقة PoE وفق IEEE 802.3af، 48V Active — https://reolink.com/product/rlc-520a/",
+        "كشف الأشخاص والمركبات والحيوانات — https://reolink.com/product/rlc-520a/"
+      ],
+      "verifiedModel": true,
+      "translations": {
+        "en": {
+          "name": "Reolink RLC-520A 5MP Dome PoE IP Camera",
+          "company": "Reolink",
+          "model": "RLC-520A",
+          "category": "Security cameras",
+          "connection": "PoE",
+          "usage": "",
+          "description": "A 5MP dome PoE IP security camera with person, vehicle, and animal detection. Reolink lists night vision up to 30 m (100 ft).",
+          "verifiedSpecs": [
+            "2560 × 1920 (5MP) resolution — https://reolink.com/product/rlc-520a/",
+            "Night vision up to 30 m (100 ft), with 18 IR LEDs — https://reolink.com/product/rlc-520a/",
+            "PoE per IEEE 802.3af, 48V Active — https://reolink.com/product/rlc-520a/",
+            "Person, vehicle, and animal detection — https://reolink.com/product/rlc-520a/"
+          ],
+          "copyrightStatus": "Image hosted on Reolink's server and shown on its official RLC-520A product page. Reolink's terms reserve site content, including images, to Reolink, licensors, or other parties and prohibit copying/distribution without permission. No commercial reuse permission is stated; obtain permission before commercial use."
+        }
+      }
+    },
+    {
+      "id": "reolink-rlc-1224a",
+      "company": "Reolink",
+      "model": "RLC-1224A",
+      "name": "كاميرا مراقبة Reolink RLC-1224A بدقة 12 ميجابكسل مع كشاف",
+      "description": "كاميرا مراقبة شبكية من Reolink بدقة 12 ميجابكسل، تدعم PoE وكشف الأشخاص والمركبات والحيوانات الأليفة، والصوت ثنائي الاتجاه.",
+      "category": "كاميرات المراقبة",
+      "connection": "PoE",
+      "usage": "",
+      "icon": "camera",
+      "image": "/images/products/item-004.png",
+      "manufacturerPage": "https://reolink.com/product/rlc-1224a/",
+      "sourceUrls": ["https://reolink.com/product/rlc-1224a/", "https://reolink.com/terms-conditions/"],
+      "imageSourcePage": "https://reolink.com/product/rlc-1224a/",
+      "copyrightStatus": "حقوق محتوى وصور الموقع تعود إلى Reolink أو المرخِّصين أو أطراف أخرى وفق شروط الشركة. لا تمنح الشروط إذنًا بإعادة الاستخدام التجاري وتنص على عدم الاستخدام دون تفويض؛ يلزم الحصول على إذن قبل الاستخدام التجاري.",
+      "verifiedSpecs": [
+        "دقة 12 ميجابكسل (12MP UHD) — https://reolink.com/product/rlc-1224a/",
+        "PoE لنقل الفيديو والطاقة عبر كابل شبكة واحد — https://reolink.com/product/rlc-1224a/",
+        "كشف الأشخاص والمركبات والحيوانات الأليفة — https://reolink.com/product/rlc-1224a/",
+        "ميكروفون ومكبر صوت مدمجان للصوت ثنائي الاتجاه — https://reolink.com/product/rlc-1224a/"
+      ],
+      "verifiedModel": true,
+      "translations": {
+        "en": {
+          "name": "Reolink RLC-1224A 12MP UHD PoE Security Camera with Spotlight",
+          "company": "Reolink",
+          "model": "RLC-1224A",
+          "category": "Security cameras",
+          "connection": "PoE",
+          "usage": "",
+          "description": "A 12MP Reolink network security camera with PoE, person, vehicle, and pet detection, and two-way audio.",
+          "verifiedSpecs": [
+            "12MP UHD resolution — https://reolink.com/product/rlc-1224a/",
+            "PoE carries video and power over one network cable — https://reolink.com/product/rlc-1224a/",
+            "Person, vehicle, and pet detection — https://reolink.com/product/rlc-1224a/",
+            "Built-in microphone and speaker for two-way audio — https://reolink.com/product/rlc-1224a/"
+          ],
+          "copyrightStatus": "Reolink's terms assign website content and images to Reolink, its licensors, or other parties. They do not grant commercial reuse and prohibit use without authorization; permission is required before commercial use."
+        }
+      }
+    },
+    {
+      "id": "reolink-trackmix-poe",
+      "company": "Reolink",
+      "model": "TrackMix PoE",
+      "name": "كاميرا Reolink TrackMix PoE بعدستين",
+      "description": "كاميرا مراقبة شبكية PoE بعدستين، تعرض مشهدًا واسعًا وتفاصيل مقرّبة، وتدعم التتبع التلقائي. تؤكد صفحة الشركة اسم TrackMix PoE تحديدًا.",
+      "category": "كاميرات المراقبة",
+      "connection": "PoE",
+      "usage": "",
+      "icon": "camera",
+      "image": "/images/products/item-005.webp",
+      "manufacturerPage": "https://reolink.com/product/reolink-trackmix-poe/",
+      "sourceUrls": [
+        "https://reolink.com/product/reolink-trackmix-poe/",
+        "https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/reolink-trackmix-poe-1773677749429-reolink-trackmix-poe.pdf",
+        "https://reolink.com/distributor-terms-conditions/"
+      ],
+      "imageSourcePage": "https://reolink.com/product/reolink-trackmix-poe/",
+      "copyrightStatus": "الصورة على CDN الرسمي لـReolink؛ لم يحدد المصدر مصورًا أو صاحب حق منفصلًا. شروط الموزعين تسمح ببعض استخدام صور المنتجات الرسمية للترويج، لكنها تستثني صور الموقع الحالية أو الصور التي التقطتها Reolink؛ لذلك لا يوجد إذن عام واضح لهذه الصورة، والإذن خارج نطاق الموزعين غير معلوم.",
+      "verifiedSpecs": [
+        "دقة تصل إلى 3840 × 2160 (8MP) عند 25 إطارًا/ثانية — https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/reolink-trackmix-poe-1773677749429-reolink-trackmix-poe.pdf",
+        "تقريب هجين 6× — https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/reolink-trackmix-poe-1773677749429-reolink-trackmix-poe.pdf",
+        "PoE وفق IEEE 802.3af بجهد 48V — https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/reolink-trackmix-poe-1773677749429-reolink-trackmix-poe.pdf",
+        "تصنيف مقاومة للعوامل الجوية IP65 — https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/reolink-trackmix-poe-1773677749429-reolink-trackmix-poe.pdf"
+      ],
+      "verifiedModel": true,
+      "translations": {
+        "en": {
+          "name": "Reolink TrackMix PoE Dual-Lens Security Camera",
+          "company": "Reolink",
+          "model": "TrackMix PoE",
+          "category": "Security cameras",
+          "connection": "PoE",
+          "usage": "",
+          "description": "A dual-lens PoE network camera with wide and close-up views and auto-tracking. Reolink identifies the exact model as TrackMix PoE.",
+          "verifiedSpecs": [
+            "Up to 3840 × 2160 (8MP) at 25 fps — https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/reolink-trackmix-poe-1773677749429-reolink-trackmix-poe.pdf",
+            "6× hybrid zoom — https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/reolink-trackmix-poe-1773677749429-reolink-trackmix-poe.pdf",
+            "PoE per IEEE 802.3af at 48V — https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/reolink-trackmix-poe-1773677749429-reolink-trackmix-poe.pdf",
+            "IP65 weather-resistance rating — https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/reolink-trackmix-poe-1773677749429-reolink-trackmix-poe.pdf"
+          ],
+          "copyrightStatus": "Image on Reolink's official CDN. Distributor terms allow some promotional use of official product images but exclude current site photos or images taken by Reolink. No general permission is clear for this image; permission outside distributor scope is unknown."
+        }
+      }
+    },
+    {
+      "id": "reolink-e1-pro",
+      "company": "Reolink",
+      "model": "E1 Pro",
+      "name": "كاميرا مراقبة داخلية Reolink E1 Pro",
+      "description": "كاميرا مراقبة داخلية لاسلكية من Reolink بدقة 5 ميجابكسل، مع دوران وإمالة لتغطية الغرفة. تدعم نطاقي Wi‑Fi بتردد 2.4 و5 غيغاهرتز.",
+      "category": "كاميرات المراقبة",
+      "connection": "Wi‑Fi",
+      "usage": "",
+      "icon": "camera",
+      "image": "/images/products/item-006.png",
+      "manufacturerPage": "https://reolink.com/product/e1-pro/",
+      "sourceUrls": [
+        "https://reolink.com/product/e1-pro/",
+        "https://home-cdn.reolink.us/wp-content/uploads/public/specs-pdf/e1-pro-1744359484663-e1-pro.pdf",
+        "https://reolink.com/terms-conditions/",
+        "https://reolink.com/ai-use-policy/",
+        "https://reolink.com/distributor-terms-conditions/"
+      ],
+      "imageSourcePage": "https://reolink.com/product/e1-pro/",
+      "copyrightStatus": "حقوق الصورة تعود إلى Reolink أو مرخّصيها أو أطراف أخرى وفق شروط الشركة. لا يظهر ترخيص عام لإعادة الاستخدام التجاري، والشروط تمنع استخدام الملكية الفكرية دون موافقة خطية مسبقة. شروط الموزعين تسمح لبعض الموزعين باستخدام صور المنتجات ضمن شروطها، لكن انطباق ذلك على هذا الكتالوج غير مؤكد؛ الإذن التجاري غير معلوم دون موافقة الشركة.",
+      "verifiedSpecs": [
+        "الدقة: 2880 × 1616 بكسل (5 ميجابكسل) — https://reolink.com/product/e1-pro/",
+        "Wi‑Fi بنطاقي 2.4 و5 غيغاهرتز — https://reolink.com/product/e1-pro/",
+        "أقصى حركة: دوران 355° وإمالة 50° — https://reolink.com/product/e1-pro/"
+      ],
+      "verifiedModel": true,
+      "translations": {
+        "en": {
+          "name": "Reolink E1 Pro Indoor Security Camera",
+          "company": "Reolink",
+          "model": "E1 Pro",
+          "category": "Security cameras",
+          "connection": "Wi‑Fi",
+          "usage": "",
+          "description": "Reolink indoor Wi-Fi camera with 5MP resolution and pan-and-tilt movement for room coverage. It supports 2.4 GHz and 5 GHz Wi-Fi bands.",
+          "verifiedSpecs": [
+            "2880 × 1616 (5MP) resolution — https://reolink.com/product/e1-pro/",
+            "2.4 GHz and 5 GHz Wi-Fi — https://reolink.com/product/e1-pro/",
+            "Pan 355° and tilt 50° — https://reolink.com/product/e1-pro/"
+          ],
+          "copyrightStatus": "Image rights belong to Reolink, its licensors, or other parties under its terms. No general commercial reuse license is stated; written permission is required. Distributor terms permit some uses under conditions, but their application to this catalog is unconfirmed."
+        }
+      }
+    },
+    {
+      "id": "reolink-argus-3-pro",
+      "company": "Reolink",
+      "model": "Argus 3 Pro",
+      "name": "كاميرا Reolink Argus 3 Pro اللاسلكية",
+      "description": "كاميرا مراقبة لاسلكية تعمل بالبطارية بدقة 5 ميجابكسل، مع اتصال Wi‑Fi مزدوج النطاق ورؤية ليلية ملونة عبر كشاف مدمج. تدعم الشحن بالطاقة الشمسية واكتشاف الأشخاص والمركبات والحيوانات.",
+      "category": "كاميرات المراقبة",
+      "connection": "Wi‑Fi",
+      "usage": "",
+      "icon": "camera",
+      "image": "/images/products/item-007.png",
+      "manufacturerPage": "https://reolink.com/product/argus-3-pro/",
+      "sourceUrls": ["https://reolink.com/product/argus-3-pro/", "https://m.reolink.com/us/terms-conditions/"],
+      "imageSourcePage": "https://reolink.com/product/argus-3-pro/",
+      "copyrightStatus": "حقوق محتوى الموقع، ومنها الصور، تعود إلى Reolink أو المرخِّصين أو أطراف أخرى وفق شروط الشركة؛ لم تُحدد ملكية هذه الصورة بعينها. لا يصرح المصدر بإعادة الاستخدام التجاري، وتحظر الشروط نسخ أو توزيع المحتوى دون إذن صريح أو موافقة خطية.",
+      "verifiedSpecs": [
+        "الدقة: 5 ميجابكسل (2880 × 1620) — https://reolink.com/product/argus-3-pro/",
+        "Wi‑Fi مزدوج النطاق: 2.4 و5 غيغاهرتز — https://reolink.com/product/argus-3-pro/",
+        "كشف الأشخاص والمركبات والحيوانات — https://reolink.com/product/argus-3-pro/",
+        "رؤية ليلية ملونة بكشاف مدمج ودعم الشحن بلوح شمسي — https://reolink.com/product/argus-3-pro/"
+      ],
+      "verifiedModel": true,
+      "translations": {
+        "en": {
+          "name": "Reolink Argus 3 Pro Wireless Camera",
+          "company": "Reolink",
+          "model": "Argus 3 Pro",
+          "category": "Security cameras",
+          "connection": "Wi‑Fi",
+          "usage": "",
+          "description": "A 5MP battery-powered wireless camera with dual-band Wi-Fi and color night vision from a built-in spotlight. It supports solar charging and detection of people, vehicles, and animals.",
+          "verifiedSpecs": [
+            "5MP (2880 × 1620) resolution — https://reolink.com/product/argus-3-pro/",
+            "Dual-band 2.4/5 GHz Wi-Fi — https://reolink.com/product/argus-3-pro/",
+            "Person, vehicle, and animal detection — https://reolink.com/product/argus-3-pro/",
+            "Color night vision with spotlight and solar charging support — https://reolink.com/product/argus-3-pro/"
+          ],
+          "copyrightStatus": "Reolink's terms assign website content, including images, to Reolink, its licensors, or other parties; the individual image rights holder is not identified. Commercial reuse permission is not stated, and the terms prohibit copying or distribution without express or written permission."
+        }
+      }
+    },
+    {
+      "id": "reolink-altas",
+      "company": "Reolink",
+      "model": "Altas",
+      "name": "كاميرا Reolink Altas الأمنية",
+      "description": "كاميرا مراقبة لاسلكية تعمل بالبطارية بدقة 2K، مع تسجيل مسبق ورؤية ليلية ملونة ColorX. تذكر الشركة أن عمر البطارية قد يصل إلى 540 يومًا في وضع استشعار الحركة وفق اختبارها المعلن.",
+      "category": "كاميرات المراقبة",
+      "connection": "Wi‑Fi",
+      "usage": "",
+      "icon": "camera",
+      "image": "/images/products/item-008.png",
+      "manufacturerPage": "https://reolink.com/product/reolink-altas/",
+      "sourceUrls": ["https://reolink.com/product/reolink-altas/", "https://reolink.com/terms-conditions/"],
+      "imageSourcePage": "https://reolink.com/product/reolink-altas/",
+      "copyrightStatus": "حقوق مواد الموقع، ومنها الصور، تعود إلى Reolink Innovation Limited أو مرخّصيها أو أطراف أخرى وفق شروط الشركة. تحظر الشروط النسخ وإعادة النشر دون إذن مسبق؛ لم يظهر تصريح يجيز إعادة الاستخدام التجاري، ويلزم إذن صاحب الحق قبل الاستخدام التجاري.",
+      "verifiedSpecs": [
+        "دقة 2K وتصميم Bullet يعمل بالبطارية — https://reolink.com/product/reolink-altas/",
+        "التسجيل المسبق حتى 10 ثوانٍ قبل اكتشاف الحركة — https://reolink.com/product/reolink-altas/",
+        "عمر بطارية معلن يصل إلى 540 يومًا عند نحو 5 دقائق تسجيل يوميًا — https://reolink.com/product/reolink-altas/",
+        "Wi‑Fi 6 ثنائي النطاق — https://reolink.com/product/reolink-altas/"
+      ],
+      "verifiedModel": true,
+      "translations": {
+        "en": {
+          "name": "Reolink Altas Security Camera",
+          "company": "Reolink",
+          "model": "Altas",
+          "category": "Security cameras",
+          "connection": "Wi‑Fi",
+          "usage": "",
+          "description": "A 2K battery-powered security camera with pre-recording and ColorX full-color night vision. Reolink states battery life of up to 540 days in motion-detection mode under its stated test conditions.",
+          "verifiedSpecs": [
+            "2K resolution and battery-powered bullet design — https://reolink.com/product/reolink-altas/",
+            "Pre-recording up to 10 seconds before motion detection — https://reolink.com/product/reolink-altas/",
+            "Advertised battery life up to 540 days at about 5 minutes of recording daily — https://reolink.com/product/reolink-altas/",
+            "Dual-band Wi-Fi 6 — https://reolink.com/product/reolink-altas/"
+          ],
+          "copyrightStatus": "Reolink Innovation Limited, licensors, or other parties hold rights to site materials, including images. The terms prohibit copying and republication without prior permission; no commercial reuse license is stated. Obtain permission before commercial use."
+        }
+      }
+    }
+  ]
+}
